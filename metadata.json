@@ -1,0 +1,6 @@
+{
+  "name": "Shinjuku Massage",
+  "description": "Layanan massage panggilan 24 jam khusus hotel, rumah, apartemen, dan kost untuk cakupan wilayah DKI Jakarta dan sekitarnya dengan booking online cepat, pilihan terapis profesional, galeri foto, testimoni, dan WhatsApp 081401610376.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
